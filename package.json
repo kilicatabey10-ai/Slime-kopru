@@ -1,13 +1,16 @@
 {
-  "name": "slime-live-studio-bridge",
-  "version": "1.0.0",
-  "description": "SLIME LIVE STUDIO icin TikTok Live WebSocket koprusu",
-  "main": "server.js",
-  "scripts": {
-    "start": "node server.js"
-  },
-  "dependencies": {
-    "tiktok-live-connector": "^1.2.3",
-    "ws": "^8.18.0"
-  }
+"name": "slime-live-studio-bridge",
+"version": "1.0.0",
+"description": "SLIME LIVE STUDIO icin TikTok Live WebSocket koprusu",
+"main": "server.js",
+"engines": {
+"node": ">=20.0.0 <21.0.0"
+},
+"scripts": {
+"start": "node server.js"
+},
+"dependencies": {
+"tiktok-live-connector": "^1.2.3",
+"ws": "^8.18.0"
+}
 }
